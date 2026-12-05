@@ -1,0 +1,118 @@
+{
+  "test": {
+    "roc_auc": 0.9738247863247863,
+    "pr_auc": 0.9803820749007576,
+    "planet_precision": 0.8867924528301887,
+    "planet_recall": 0.9791666666666666,
+    "planet_f1": 0.9306930693069307,
+    "macro_f1": 0.9174013291740133,
+    "accuracy": 0.9195402298850575,
+    "confusion_matrix": [
+      [
+        33,
+        6
+      ],
+      [
+        1,
+        47
+      ]
+    ],
+    "n": 87,
+    "n_planets": 48
+  },
+  "test_ci95": {
+    "roc_auc": [
+      0.9423228259088302,
+      0.9938105971896954
+    ],
+    "pr_auc": [
+      0.9527348940750944,
+      0.9957326791331736
+    ],
+    "planet_precision": [
+      0.7872340425531915,
+      0.9629797979797979
+    ],
+    "planet_recall": [
+      0.9297932330827068,
+      1.0
+    ]
+  },
+  "split_sizes": {
+    "train": 423,
+    "val": 94,
+    "test": 87
+  },
+  "per_seed_test": [
+    {
+      "seed": 0,
+      "val_pr_auc": 0.9917424614548547,
+      "threshold": 0.7441895008087158,
+      "pr_auc": 0.9803820749007576,
+      "roc_auc": 0.9738247863247863,
+      "planet_precision": 0.8867924528301887,
+      "planet_recall": 0.9791666666666666,
+      "macro_f1": 0.9174013291740133
+    },
+    {
+      "seed": 1,
+      "val_pr_auc": 0.9916722635476254,
+      "threshold": 0.5367785692214966,
+      "pr_auc": 0.9703370563841524,
+      "roc_auc": 0.9594017094017094,
+      "planet_precision": 0.8461538461538461,
+      "planet_recall": 0.9166666666666666,
+      "macro_f1": 0.8589189189189189
+    },
+    {
+      "seed": 2,
+      "val_pr_auc": 0.9847059666990912,
+      "threshold": 0.2966138422489166,
+      "pr_auc": 0.9750566915835892,
+      "roc_auc": 0.9668803418803419,
+      "planet_precision": 0.8490566037735849,
+      "planet_recall": 0.9375,
+      "macro_f1": 0.8702020887020209
+    },
+    {
+      "seed": 3,
+      "val_pr_auc": 0.9881885301410179,
+      "threshold": 0.6848393082618713,
+      "pr_auc": 0.9743328064608988,
+      "roc_auc": 0.969017094017094,
+      "planet_precision": 0.9361702127659575,
+      "planet_recall": 0.9166666666666666,
+      "macro_f1": 0.9188540972684877
+    },
+    {
+      "seed": 4,
+      "val_pr_auc": 0.9883098404543404,
+      "threshold": 0.7989657521247864,
+      "pr_auc": 0.9702792110197084,
+      "roc_auc": 0.9599358974358975,
+      "planet_precision": 0.9166666666666666,
+      "planet_recall": 0.9166666666666666,
+      "macro_f1": 0.907051282051282
+    }
+  ],
+  "config_comparison_val": [
+    {
+      "config": "flip",
+      "val_pr_auc_mean": 0.989,
+      "val_pr_auc_std": 0.003,
+      "best_epoch_mean": 14.8
+    },
+    {
+      "config": "flip+noise",
+      "val_pr_auc_mean": 0.989,
+      "val_pr_auc_std": 0.002,
+      "best_epoch_mean": 18.6
+    },
+    {
+      "config": "no_aug",
+      "val_pr_auc_mean": 0.983,
+      "val_pr_auc_std": 0.004,
+      "best_epoch_mean": 12.2
+    }
+  ]
+}

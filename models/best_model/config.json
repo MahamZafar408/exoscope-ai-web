@@ -1,0 +1,53 @@
+{
+  "version": "0.1.0",
+  "created_utc": "2026-12-04T06:31:21.116779+00:00",
+  "global_bins": 2001,
+  "local_bins": 201,
+  "threshold": 0.7441895008087158,
+  "inconclusive_band": 0.1,
+  "score_type": "uncalibrated model score",
+  "normalization": "per-view: subtract median, divide by |min| (see preprocess.py)",
+  "preprocess": {
+    "global_bins": 2001,
+    "local_bins": 201,
+    "local_width_durations": 4.0,
+    "mask_duration_factor": 2.0,
+    "max_mask_period_fraction": 0.5,
+    "flatten_window_durations": 3.0,
+    "min_flatten_window_days": 0.75,
+    "max_flatten_window_days": 5.0,
+    "outlier_sigma_upper": 4.0,
+    "normalization": "per-view: subtract median, divide by |min|",
+    "seed": 42,
+    "split": "by kepid, stratified by star_group",
+    "fractions": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    }
+  },
+  "model": {
+    "global_bins": 2001,
+    "local_bins": 201,
+    "global_blocks": 5,
+    "local_blocks": 2,
+    "base_channels": 16,
+    "max_channels": 64,
+    "kernel_size": 5,
+    "hidden": 64,
+    "dropout": 0.5
+  },
+  "training": {
+    "augmentation": {
+      "flip": true,
+      "noise": 0.0
+    },
+    "seed": 0,
+    "best_epoch": 15,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch": 32
+  },
+  "trained_on": "Kepler KOI CONFIRMED vs FALSE POSITIVE; split by KIC ID"
+}

@@ -1,0 +1,42 @@
+/* ExoScope AI design tokens: deep-space blues with cyan accents */
+:root {
+  --bg-0: #030816;
+  --bg-1: #061230;
+  --bg-2: #0a1d4a;
+  --blue-300: #93c5fd;
+  --blue-400: #60a5fa;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --cyan: #22d3ee;
+  --indigo: #818cf8;
+
+  --text: #e9f0ff;
+  --muted: #a3b6dc;
+  --faint: #7d92b8;
+
+  --glass: rgba(13, 30, 72, 0.55);
+  --glass-strong: rgba(10, 24, 60, 0.82);
+  --glass-border: rgba(110, 160, 255, 0.2);
+  --glass-border-strong: rgba(130, 180, 255, 0.4);
+
+  --ok: #34d399;
+  --ok-bg: rgba(52, 211, 153, 0.12);
+  --bad: #fb7185;
+  --bad-bg: rgba(251, 113, 133, 0.12);
+  --warn: #fbbf24;
+  --warn-bg: rgba(251, 191, 36, 0.12);
+  --info: #60a5fa;
+  --info-bg: rgba(96, 165, 250, 0.12);
+
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 26px;
+  --shadow: 0 24px 60px -24px rgba(37, 99, 235, 0.55);
+  --shadow-sm: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --grad-primary: linear-gradient(135deg, #3b82f6 0%, #2563eb 45%, #22d3ee 140%);
+  --grad-text: linear-gradient(90deg, #bfdbfe, #60a5fa 45%, #22d3ee);
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --maxw: 1180px;
+}

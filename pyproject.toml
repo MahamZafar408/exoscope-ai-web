@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exoscope-ai"
+version = "0.1.0"
+description = "Vetting of Kepler exoplanet candidates with a two-branch 1D CNN"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src", "app"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "app", "api", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N"]

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+!frontend/dist/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+
+# Data and large files
+data/raw/
+data/cache/
+*.fits
+*.h5
+*.ckpt
+*.pkl
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+.DS_Store
+
+# KOI table is downloaded on first use
+data/koi/*.csv
+
+# Frontend
+frontend/node_modules/

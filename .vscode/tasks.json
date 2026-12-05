@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run web app (opens browser)",
+      "type": "shell",
+      "command": "python run_web.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: dev server (hot reload)",
+      "type": "shell",
+      "command": "cd frontend && npm run dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: build",
+      "type": "shell",
+      "command": "cd frontend && npm install && npm run build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run app",
+      "type": "shell",
+      "command": "streamlit run app/streamlit_app.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": "pytest -q",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Lint",
+      "type": "shell",
+      "command": "ruff check . && ruff format --check .",
+      "problemMatcher": []
+    }
+  ]
+}

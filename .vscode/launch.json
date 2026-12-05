@@ -1,0 +1,56 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Web app: FastAPI + React (http://localhost:8000)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "api.main:app",
+        "--port",
+        "8000"
+      ],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}:${workspaceFolder}/src"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "Streamlit: ExoScope AI",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app/streamlit_app.py",
+        "--server.port=8501"
+      ],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src:${workspaceFolder}/app"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "Streamlit: demo mode (stub model)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app/streamlit_app.py",
+        "--server.port=8501"
+      ],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src:${workspaceFolder}/app",
+        "EXOSCOPE_MODEL_MODE": "stub"
+      }
+    },
+    {
+      "name": "Generate demo data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/make_demo_data.py"
+    }
+  ]
+}
