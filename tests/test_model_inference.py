@@ -49,7 +49,7 @@ def test_shipped_model_loads_strictly():
 
     if not (config.DEFAULT_MODEL_DIR / "model.pt").exists():
         pytest.skip("no trained model.pt in models/best_model")
-    b = load_model()
+    b = load_model(config.DEFAULT_MODEL_DIR)
     assert not b.is_stub and b.model is not None
     p = predict(b, np.zeros(2001, np.float32), np.zeros(201, np.float32))
     assert 0.0 <= p.score <= 1.0

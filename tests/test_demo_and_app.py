@@ -25,6 +25,26 @@ def test_all_demo_stars_produce_clean_views():
         assert np.isfinite(res.views.global_view).all()
 
 
+def test_shipped_real_demo_stars_run_through_the_trained_model(monkeypatch):
+    """The real Kepler stars in data/demo work end to end with the shipped model."""
+    if not (config.DEFAULT_MODEL_DIR / "model.pt").exists():
+        pytest.skip("no trained model.pt in models/best_model")
+    real_dir = config.ROOT_DIR / "data" / "demo"
+    monkeypatch.setattr(config, "DEMO_DIR", real_dir)
+    monkeypatch.setattr(config, "DEMO_INDEX_PATH", real_dir / "demo_index.csv")
+    bundle = load_model(config.DEFAULT_MODEL_DIR)
+    assert not bundle.is_stub
+    index = load_demo_index()
+    assert len(index) >= 1
+    for row in index.itertuples():
+        lc = load_demo_curve(row.demo_id)
+        res = run_analysis(
+            bundle, lc, row.period_days, row.t0_bkjd, row.duration_hours, source=row.demo_id
+        )
+        assert np.isfinite(res.views.global_view).all()
+        assert 0.0 <= res.prediction.score <= 1.0 and not res.prediction.is_stub
+
+
 def _app(page: str) -> AppTest:
     return AppTest.from_file(str(ROOT / page), default_timeout=60)
 
