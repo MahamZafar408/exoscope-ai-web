@@ -164,7 +164,7 @@ Experience ExoScope AI:
 ### 1. Clone the Repository
 
 ```bash
-git clone <https://github.com/MahamZafar408/exoscope-ai-web>
+git clone https://github.com/MahamZafar408/exoscope-ai-web.git
 cd exoscope-ai
 ```
 
